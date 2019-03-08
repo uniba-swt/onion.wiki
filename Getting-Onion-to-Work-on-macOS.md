@@ -1,3 +1,5 @@
+> Note: All the changes detailed below have already been applied to this fork of the Onion library.
+
 1. Clone the master branch of [Onion](https://github.com/davidmoreno/onion)
 2. [CMakeLists.txt](https://github.com/davidmoreno/onion/blob/master/CMakeLists.txt): Change the CMake minimum required version to 3.6. Delete the CMake policy command.
 3. Remove the deprecated use of `sem_init(...)` from [/src/onion/poller_libev.c](https://github.com/davidmoreno/onion/blob/master/src/onion/poller_libev.c) and [/src/onion/poller_libevent.c](https://github.com/davidmoreno/onion/blob/master/src/onion/poller_libevent.c) and implement proper freeing of semaphores:
