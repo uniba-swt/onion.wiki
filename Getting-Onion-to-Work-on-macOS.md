@@ -1,4 +1,4 @@
-> Note: All the changes detailed below have already been applied to this fork of the Onion library.
+> Note: All the changes detailed below have already been applied to this [fork](https://github.com/uniba-swt/onion/commit/4ca12e4c4a2c964967778bfc3b248e071149e6c9#diff-d1f5379bb2dab6679e110951371b8bb2) of the Onion library.
 
 1. Clone the master branch of [Onion](https://github.com/davidmoreno/onion)
 2. [CMakeLists.txt](https://github.com/davidmoreno/onion/blob/master/CMakeLists.txt): Change the CMake minimum required version to 3.6. Delete the CMake policy command.
