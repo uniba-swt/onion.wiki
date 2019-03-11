@@ -44,7 +44,7 @@ The retrieval of the asset (from an absolute file path) is performed by `onion_s
 
 
 # Onion Library for macOS
-> Note: All the changes detailed here have already been applied to this [fork](https://github.com/uniba-swt/onion/blob/9aded3fc493e50538b1ecfb15ef8ff3d3b1ae711/src/onion/mime.c) of the Onion library.
+> Note: All the changes detailed here have already been applied to this [fork](https://github.com/uniba-swt/onion/blob/9aded3fc493e50538b1ecfb15ef8ff3d3b1ae711/src/onion/mime.c#L102-L120) of the Onion library.
 
 For Onion to apply the correct [mime type](https://www.iana.org/assignments/media-types/media-types.xhtml) to files it serves, it reads the `/etc/mime.types` file that is available on Linux operating systems, but not on macOS. A workaround is to have a local copy of `mime.types` which can be read when `/etc/mime.types` cannot be found.
 
