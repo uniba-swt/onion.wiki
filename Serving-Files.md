@@ -1,4 +1,4 @@
-# Program that uses the Onion Library
+# Additions to the Onion-based Program
 1. Add the base URL, e.g., `http://localhost:2048/assets`, that will be responsible for serving out the files. Use a regular expression, e.g., `^assets`, that will match the base URL and pass on the remaining URL to the handler:
 ```c
 onion *o = onion_new(O_THREADED);
@@ -43,12 +43,12 @@ static onion_connection_status handler_assets(void *_, onion_request *req,
 The retrieval of the asset (from an absolute file path) is performed by `onion_shortcut_response_file(...)` in [shortcuts.c](https://github.com/davidmoreno/onion/blob/master/src/onion/shortcuts.c#L149), which also sets the file's [mime type](https://www.iana.org/assignments/media-types/media-types.xhtml) in Onion's response header.
 
 
-# Onion Library for macOS
+# Mime Types Under macOS
 > Note: All the changes detailed here have already been applied to this [fork](https://github.com/uniba-swt/onion/blob/9aded3fc493e50538b1ecfb15ef8ff3d3b1ae711/src/onion/mime.c#L102-L120) of the Onion library.
 
 For Onion to apply the correct [mime type](https://www.iana.org/assignments/media-types/media-types.xhtml) to files it serves, it reads the `/etc/mime.types` file that is available on Linux operating systems, but not on macOS. A workaround is to have a local copy of `mime.types` which can be read when `/etc/mime.types` cannot be found.
 
-1. Save a copy of `/etc/mime.types` in to `src/onion/mime.types`,
+1. Save a copy of `/etc/mime.types` to `src/onion/mime.types`,
 
 2. Extend `onion_mime_fill(...)` in [mime.c](https://github.com/davidmoreno/onion/blob/master/src/onion/mime.c#L95) to read the local copy of `mime.types`.
 
