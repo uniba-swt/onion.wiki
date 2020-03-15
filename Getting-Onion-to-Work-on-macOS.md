@@ -10,3 +10,7 @@
 4. Resolve some of the compilation warnings by including `<strings.h>`, `<stdlib.h>`, and `<alloca.h>`, by using `%lld` for printf, and by using the correct `onion_poller_slot_type_e` parameter type.
 5. Run CMake from the build directory: `cmake ..`
 6. Compile the static Onion C library (dynamic C++ library does not compile): `make onion_static`
+
+# Features Not Compiled
+*  C++ bindings, examples, and tests
+*  OTemplate tool, examples, and tests
